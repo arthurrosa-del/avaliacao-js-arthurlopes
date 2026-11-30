@@ -1,55 +1,83 @@
-* { 
- box-sizing: border-box; 
- margin: 0; 
- padding: 0; 
-} 
-body { 
- font-family: Arial, sans-serif; 
- background-color: #eef2f7; 
- color: #222; 
-} 
-.container { 
- max-width: 480px; 
- margin: 40px auto; 
- padding: 24px; 
- background-color: #fff; 
- border-radius: 10px; 
- box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
-} 
-h1 { 
- text-align: center; 
- color: #1f4e79; 
- margin-bottom: 20px; 
-} 
-form { 
- display: flex; 
- flex-direction: column; 
- gap: 6px; 
-} 
-input { 
- padding: 8px; 
- border: 1px solid #aab; 
- border-radius: 6px; 
- margin-bottom: 8px; 
-} 
-button { 
- padding: 10px; 
- border: none; 
- border-radius: 6px; 
- background-color: #1f4e79; 
- color: #fff; 
- font-weight: bold; 
- cursor: pointer; 
-} 
-button:hover { 
- background-color: #163a5c; 
-} 
-.erro { 
- color: #c0392b; 
- margin-top: 12px; 
- font-weight: bold; 
-} 
-.resultado { 
- margin-top: 16px; 
- line-height: 1.6; 
+html {
+    box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    padding: 30px;
+    background: #e8edf3;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.cartao {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.cartao h1 {
+    margin-bottom: 10px;
+    text-align: center;
+    color: #2456a6;
+}
+
+.cartao > p {
+    margin-bottom: 20px;
+    text-align: center;
+    color: #555;
+}
+
+.cartao label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 700;
+}
+
+.cartao input {
+    width: 100%;
+    margin-top: 5px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.cartao button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 13px;
+    border: 0;
+    border-radius: 6px;
+    background: #2456a6;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.cartao button:hover {
+    background: #163c78;
+}
+
+#erro {
+    margin-top: 15px;
+    color: #f00;
+    font-weight: 700;
+}
+
+#resultado {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f2f6fc;
+    border-radius: 8px;
+    line-height: 1.8;
 }
