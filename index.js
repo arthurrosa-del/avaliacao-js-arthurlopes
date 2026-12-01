@@ -3,7 +3,7 @@ const formulario = document.getElementById("form-pedido");
 formulario.addEventListener("submit", function(event) {
     event.preventDefault();
 
-    // Variaveis
+    // Capturar os valores
     let cliente = document.getElementById("cliente").value.trim();
     let cpf = document.getElementById("cpf").value.trim();
     let produto = document.getElementById("produto").value.trim();
@@ -13,6 +13,7 @@ formulario.addEventListener("submit", function(event) {
     let erro = document.getElementById("erro");
     let resultado = document.getElementById("resultado");
 
+    
     erro.textContent = "";
     resultado.innerHTML = "";
 
@@ -33,6 +34,7 @@ formulario.addEventListener("submit", function(event) {
 
     cliente = cliente.toUpperCase();
 
+    // Converter preço
     let preco = Number(
         precoTexto.replace("R$", "").trim().replace(",", ".")
     );
@@ -45,15 +47,15 @@ formulario.addEventListener("submit", function(event) {
     // Subtotal
     let subtotal = preco * quantidade;
 
-    // R5 - Desconto de 10%
+    //Desconto de 10%
     let desconto = quantidade >= 10 ? subtotal * 0.10 : 0;
 
-    // R6 - Frete
+    // Frete
     let frete = (subtotal - desconto) >= 200 ? 0 : 15;
 
     let total = subtotal - desconto + frete;
 
-    // Deixar os valores em reais
+    // Formatar valores em reais
     function formatar(valor) {
         return valor.toLocaleString("pt-BR", {
             style: "currency",
